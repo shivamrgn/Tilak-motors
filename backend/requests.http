@@ -1,0 +1,98 @@
+@baseUrl = http://localhost:5000/api
+@adminToken = REPLACE_WITH_JWT_TOKEN
+
+### Health Check
+GET {{baseUrl}}/health
+
+### 1. Create Booking Enquiry (Public)
+POST {{baseUrl}}/bookings
+Content-Type: application/json
+
+{
+  "name": "Ramesh Patel",
+  "mobile": "9876500001",
+  "email": "ramesh@example.com",
+  "customerType": "Individual",
+  "pickupState": "Gujarat",
+  "pickupCity": "Ahmedabad",
+  "pickupAddress": "12, Sample Society, Sample Road",
+  "pickupPincode": "380001",
+  "pickupContactName": "Ramesh Patel",
+  "pickupContactMobile": "9876500001",
+  "deliveryState": "Maharashtra",
+  "deliveryCity": "Pune",
+  "deliveryAddress": "45, Demo Industrial Estate",
+  "deliveryPincode": "411001",
+  "deliveryContactName": "Suresh Kale",
+  "deliveryContactMobile": "9876500099",
+  "pickupDate": "2026-12-20",
+  "pickupTimeSlot": "Morning",
+  "deliveryPreference": "Standard",
+  "goodsName": "Household furniture",
+  "goodsCategory": "Furniture",
+  "approxWeight": 1.2,
+  "unit": "ton",
+  "numberOfPackages": 25,
+  "truckType": "LCV",
+  "loadType": "FTL",
+  "needLoadingHelp": true,
+  "needInsurance": true,
+  "consent": true
+}
+
+### 2. Public Booking Status Check
+GET {{baseUrl}}/bookings/status?bookingId=TM-BK-2026-0001&mobile=9876500001
+
+### 3. Customer Respond to Quote
+POST {{baseUrl}}/quotes/TM-QT-2026-0001/respond
+Content-Type: application/json
+
+{
+  "mobile": "9876500001",
+  "action": "accept"
+}
+
+### 4. Admin: List Bookings
+GET {{baseUrl}}/admin/bookings?status=&search=&page=1&limit=20
+Authorization: Bearer {{adminToken}}
+
+### 5. Admin: Get Booking Detail
+GET {{baseUrl}}/admin/bookings/BOOKING_OBJECT_ID
+Authorization: Bearer {{adminToken}}
+
+### 6. Admin: Send Quote
+POST {{baseUrl}}/admin/bookings/BOOKING_OBJECT_ID/quote
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "amount": 28500,
+  "breakdown": [
+    { "label": "Base Freight", "amount": 24000 },
+    { "label": "Loading", "amount": 1500 },
+    { "label": "Toll", "amount": 1800 },
+    { "label": "GST", "amount": 1200 }
+  ],
+  "validUntil": "2026-12-25",
+  "note": "Valid for 3 days"
+}
+
+### 7. Admin: Update Status
+PATCH {{baseUrl}}/admin/bookings/BOOKING_OBJECT_ID/status
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "status": "Picked Up",
+  "note": "Loaded at pickup warehouse"
+}
+
+### 8. Admin: Assign Truck & Driver
+PATCH {{baseUrl}}/admin/bookings/BOOKING_OBJECT_ID/assign
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "truckId": "TRUCK_OBJECT_ID",
+  "driverId": "DRIVER_OBJECT_ID"
+}

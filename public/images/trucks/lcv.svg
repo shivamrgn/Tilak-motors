@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" fill="#EEF2F8"/>
+  <rect x="0" y="275" width="600" height="85" fill="#CBD5E1"/>
+  <!-- LCV 14ft -->
+  <rect x="95" y="118" width="275" height="132" rx="8" fill="#0B1F3A"/>
+  <rect x="95" y="118" width="275" height="18" rx="4" fill="#F5A623"/>
+  <text x="122" y="185" font-family="Poppins, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">LCV 14 FT</text>
+  <text x="122" y="210" font-family="Inter, sans-serif" font-size="14" fill="#CBD5E1">4 Ton Capacity • 14 × 6 × 6 ft</text>
+  <path d="M378 145 H458 C472 145 482 154 488 172 L502 215 V250 H378 V145 Z" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M392 160 H452 L468 198 H392 V160 Z" fill="#133159"/>
+  <rect x="88" y="250" width="420" height="15" rx="5" fill="#334155"/>
+  <circle cx="170" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="170" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="445" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="445" cy="272" r="10" fill="#F5A623"/>
+</svg>

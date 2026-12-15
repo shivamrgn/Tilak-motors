@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" fill="#EEF2F8"/>
+  <rect x="0" y="275" width="600" height="85" fill="#CBD5E1"/>
+  <!-- Container 20ft -->
+  <rect x="70" y="105" width="320" height="145" rx="8" fill="#0B1F3A"/>
+  <rect x="70" y="105" width="320" height="20" rx="4" fill="#F5A623"/>
+  <path d="M110 135 V240 M150 135 V240 M190 135 V240 M230 135 V240 M270 135 V240 M310 135 V240 M350 135 V240" stroke="#1E3A5F" stroke-width="4"/>
+  <text x="102" y="185" font-family="Poppins, sans-serif" font-weight="700" font-size="25" fill="#FFFFFF">CONTAINER 20FT</text>
+  <text x="102" y="210" font-family="Inter, sans-serif" font-size="14" fill="#F5A623">10 Ton • Weatherproof</text>
+  <path d="M398 135 H476 C490 135 500 146 506 165 L520 215 V250 H398 V135 Z" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M412 152 H470 L488 195 H412 V152 Z" fill="#133159"/>
+  <rect x="65" y="250" width="462" height="15" rx="5" fill="#334155"/>
+  <circle cx="145" cy="272" r="27" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="145" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="215" cy="272" r="27" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="215" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="465" cy="272" r="27" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="465" cy="272" r="10" fill="#F5A623"/>
+</svg>

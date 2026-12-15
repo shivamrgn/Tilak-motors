@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" fill="#EEF2F8"/>
+  <rect x="0" y="275" width="600" height="85" fill="#CBD5E1"/>
+  <!-- Mini Truck -->
+  <rect x="135" y="135" width="205" height="115" rx="8" fill="#0B1F3A"/>
+  <text x="158" y="198" font-family="Poppins, sans-serif" font-weight="700" font-size="22" fill="#F5A623">MINI TRUCK</text>
+  <text x="158" y="220" font-family="Inter, sans-serif" font-size="13" fill="#E2E8F0">0.75 Ton • 7 × 4.5 × 4.5 ft</text>
+  <path d="M348 155 H425 C438 155 448 164 454 180 L468 215 V250 H348 V155 Z" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M362 168 H418 L434 205 H362 V168 Z" fill="#133159"/>
+  <rect x="125" y="250" width="350" height="14" rx="5" fill="#334155"/>
+  <circle cx="195" cy="272" r="24" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="195" cy="272" r="9" fill="#F5A623"/>
+  <circle cx="410" cy="272" r="24" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="410" cy="272" r="9" fill="#F5A623"/>
+</svg>

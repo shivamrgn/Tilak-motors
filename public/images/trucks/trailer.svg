@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" fill="#EEF2F8"/>
+  <rect x="0" y="275" width="600" height="85" fill="#CBD5E1"/>
+  <!-- Trailer 32ft -->
+  <rect x="45" y="100" width="355" height="148" rx="8" fill="#0B1F3A"/>
+  <rect x="45" y="100" width="355" height="22" rx="4" fill="#F5A623"/>
+  <text x="82" y="182" font-family="Poppins, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">TRAILER 32FT</text>
+  <text x="82" y="208" font-family="Inter, sans-serif" font-size="14" fill="#CBD5E1">18 Ton Heavy Industrial Cargo</text>
+  <path d="M410 130 H490 C504 130 515 142 522 162 L538 215 V250 H410 V130 Z" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M424 148 H482 L500 192 H424 V148 Z" fill="#133159"/>
+  <rect x="40" y="248" width="505" height="16" rx="5" fill="#334155"/>
+  <circle cx="115" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="115" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="180" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="180" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="330" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="330" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="480" cy="272" r="26" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="480" cy="272" r="10" fill="#F5A623"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" fill="#EEF2F8"/>
+  <rect x="0" y="275" width="600" height="85" fill="#CBD5E1"/>
+  <!-- Open Body 17ft -->
+  <rect x="80" y="155" width="305" height="95" rx="6" fill="#133159" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M135 155 V250 M195 155 V250 M255 155 V250 M315 155 V250" stroke="#F5A623" stroke-width="4"/>
+  <text x="102" y="210" font-family="Poppins, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">OPEN BODY 17FT</text>
+  <path d="M392 135 H470 C484 135 494 146 500 165 L515 215 V250 H392 V135 Z" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+  <path d="M406 152 H464 L482 195 H406 V152 Z" fill="#0B1F3A"/>
+  <rect x="74" y="250" width="448" height="15" rx="5" fill="#334155"/>
+  <circle cx="155" cy="272" r="27" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="155" cy="272" r="10" fill="#F5A623"/>
+  <circle cx="460" cy="272" r="27" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="460" cy="272" r="10" fill="#F5A623"/>
+</svg>
