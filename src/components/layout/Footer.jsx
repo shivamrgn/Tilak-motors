@@ -104,7 +104,7 @@ export default function Footer() {
               {mockServices.map((service) => (
                 <li key={service.id}>
                   <Link
-                    to="/services"
+                    to={`/services#${service.id}`}
                     className="hover:text-amber transition-colors inline-block"
                   >
                     {service.title}

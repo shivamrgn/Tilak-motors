@@ -1,3 +1,5 @@
+import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import {
   MapPin,
   Route,
@@ -22,6 +24,17 @@ const iconMap = {
 };
 
 export default function Services() {
+  const { hash } = useLocation();
+  const activeId = hash ? hash.replace('#', '') : '';
+
+  useEffect(() => {
+    if (!activeId) return;
+    const el = document.getElementById(activeId);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, [activeId]);
+
   return (
     <>
       <SEO
@@ -51,10 +64,16 @@ export default function Services() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {mockServices.map((service) => {
               const Icon = iconMap[service.iconName] || Truck;
+              const isHighlighted = activeId === service.id;
               return (
                 <article
                   key={service.id}
-                  className="bg-white rounded-xl border border-slate-200 p-6 shadow-soft hover:shadow-card transition-all duration-200 flex flex-col"
+                  id={service.id}
+                  className={`scroll-mt-24 bg-white rounded-xl border p-6 shadow-soft hover:shadow-card transition-all duration-200 flex flex-col ${
+                    isHighlighted
+                      ? 'border-amber ring-2 ring-amber/40'
+                      : 'border-slate-200'
+                  }`}
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-amber mb-4">
                     <Icon className="h-6 w-6" aria-hidden="true" />
