@@ -10,7 +10,7 @@ const settingsSchema = new mongoose.Schema(
     email: { type: String, default: 'info@tilakmotors.example' },
     address: {
       type: String,
-      default: 'Transport Nagar, Main Road, Your City, Your State – 000000',
+      default: 'Plot no 103 shop no 2, APMC Market, Navi Mumbai, Maharashtra 400703',
     },
     gstNumber: { type: String, default: '' },
     logoUrl: { type: String, default: '' },

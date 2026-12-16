@@ -296,7 +296,7 @@ export const mockAdminState = {
     phone: '+91 98765 43210',
     whatsapp: '+91 98765 43210',
     email: 'info@tilakmotors.example',
-    address: 'Transport Nagar, Main Road, Your City, Your State – 000000',
+    address: 'Plot no 103 shop no 2, APMC Market, Navi Mumbai, Maharashtra 400703',
     gstNumber: '24AABCT1234F1Z5',
     notifications: {
       emailOnNewBooking: true,

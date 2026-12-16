@@ -34,7 +34,7 @@ export const siteConfig = {
     },
     email: 'info@tilakmotors.example',
     emailHref: 'mailto:info@tilakmotors.example',
-    address: 'Transport Nagar, Main Road, Your City, Your State – 000000',
+    address: 'Plot no 103 shop no 2, APMC Market, Navi Mumbai, Maharashtra 400703',
     workingHours: 'Mon–Sat, 8:00 AM – 8:00 PM',
     mapsEmbedUrl:
       import.meta.env.VITE_MAPS_EMBED_URL ||
