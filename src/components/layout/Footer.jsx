@@ -8,6 +8,7 @@ import {
   Facebook,
   Instagram,
   Linkedin,
+  Lock,
 } from 'lucide-react';
 import siteConfig from '../../config/site';
 import { mockServices } from '../../mocks/data';
@@ -92,6 +93,15 @@ export default function Footer() {
                   Get a Free Quote
                 </Link>
               </li>
+              <li>
+                <Link
+                  to="/admin/login"
+                  className="hover:text-amber transition-colors inline-flex items-center gap-1.5"
+                >
+                  <Lock className="h-3.5 w-3.5 text-amber" aria-hidden="true" />
+                  <span>Owner / Staff Login</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -154,7 +164,16 @@ export default function Footer() {
           <p>
             © {year} {siteConfig.businessName}. All rights reserved.
           </p>
-          <p>{siteConfig.serviceArea} Transport &amp; Logistics</p>
+          <div className="flex items-center gap-4">
+            <span>{siteConfig.serviceArea} Transport &amp; Logistics</span>
+            <Link
+              to="/admin/login"
+              className="inline-flex items-center gap-1 text-slate-300 hover:text-amber transition-colors font-medium"
+            >
+              <Lock className="h-3 w-3" aria-hidden="true" />
+              <span>Admin Portal</span>
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
